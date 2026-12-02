@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CleanerApp</string>
+    <string name="permission_rationale">Pour détecter les fichiers en double et nettoyer le stockage, l\'application a besoin d\'accéder à vos fichiers. Aucune donnée ne quitte votre appareil.</string>
+    <string name="grant_permission">Autoriser l\'accès</string>
+    <string name="scanning">Analyse des fichiers en cours…</string>
+    <string name="no_duplicates">Aucun doublon trouvé 🎉</string>
+    <string name="select_all">Tout sélectionner (garde la copie la plus ancienne de chaque groupe)</string>
+    <string name="delete">Supprimer</string>
+    <string name="kept_original">Conservé (original)</string>
+</resources>
