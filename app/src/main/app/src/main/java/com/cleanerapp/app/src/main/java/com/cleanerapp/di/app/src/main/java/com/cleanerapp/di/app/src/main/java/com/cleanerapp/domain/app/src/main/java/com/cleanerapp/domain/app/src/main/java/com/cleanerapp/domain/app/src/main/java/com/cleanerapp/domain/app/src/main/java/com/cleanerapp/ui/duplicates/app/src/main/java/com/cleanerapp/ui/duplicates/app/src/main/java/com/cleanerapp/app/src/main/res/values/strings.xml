@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CleanerApp</string>
+    <string name="permission_rationale">To find duplicate files and clean up storage, this app needs access to your files. No data ever leaves your device.</string>
+    <string name="grant_permission">Grant access</string>
+    <string name="scanning">Scanning files…</string>
+    <string name="no_duplicates">No duplicates found 🎉</string>
+    <string name="select_all">Select all (keeps the oldest copy in each group)</string>
+    <string name="delete">Delete</string>
+    <string name="kept_original">Kept (original)</string>
+</resources>
